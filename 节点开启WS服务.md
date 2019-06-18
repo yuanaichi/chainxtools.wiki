@@ -23,7 +23,7 @@ https://github.com/chainx-org/ChainX/releases/tag/v1.0.1
     "bootnodes": []
 }
 ```
-上面两行注释自己去掉
+上面3行注释自己去掉
 
 #### 启动同步节点
 ```
