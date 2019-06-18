@@ -11,7 +11,7 @@ https://github.com/chainx-org/ChainX/releases/tag/v1.0.1
     "rpc-external": false, 
     "ws-external": true, // 开启ws服务
     "log": "info,runtime=info",
-    "name": "ChainXTools",
+    "name": "ChainXTools", //改为自己的节点名字
     "port": 20222,
     "ws-port": 8087, // ws 服务端口号
     "rpc-port": 8086,
@@ -23,6 +23,7 @@ https://github.com/chainx-org/ChainX/releases/tag/v1.0.1
     "bootnodes": []
 }
 ```
+上面两行注释自己去掉
 
 #### 启动同步节点
 ```
