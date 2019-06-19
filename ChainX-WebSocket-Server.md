@@ -97,7 +97,7 @@ certbot --authenticator standalone --installer nginx -d ws.chainxtools.com --pre
 
 打开 chainx wallet 在右上角 点击**配置** 打开配置页面，在节点管理里面添加配置好的节点
 
-节点名称自定义， 节点地址填写  **wss://ws.chainxtools.com** (改为自己的域名)
+节点名称自定义， 节点地址填写  **wss://ws.chainxtools.com** (改为自己的域名)， 非https的使用 ws://
 
 添加好后，会显示在最后一行， 可以看到网络延迟， 最新区块高度， 可以跟其他节点对比高度
 
